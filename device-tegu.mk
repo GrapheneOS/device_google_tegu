@@ -159,6 +159,10 @@ USE_RADIO_HAL_2_2 := true
 # Allow RIL enable/disable ENDC mode during Radio OFF
 ALLOW_SET_ENDC_DURING_RADIO_OFF := true
 
+# sysconfigs from stock OS
+PRODUCT_COPY_FILES += \
+    device/google/tegu/product-sysconfig-stock.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/product-sysconfig-stock.xml
+
 #Component Override for Pixel Troubleshooting App
 PRODUCT_COPY_FILES += \
     device/google/tegu/tegu-component-overrides.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/tegu-component-overrides.xml
