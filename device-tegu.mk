@@ -50,8 +50,6 @@ $(call inherit-product-if-exists, vendor/google_devices/tegu/proprietary/device-
 $(call inherit-product-if-exists, vendor/google_devices/tegu/proprietary/tegu/device-vendor-tegu.mk)
 
 # display
-DEVICE_PACKAGE_OVERLAYS += device/google/tegu/tegu/overlay
-
 ifeq ($(RELEASE_PIXEL_AIDL_AUDIO_HAL),true)
 USE_AUDIO_HAL_AIDL := true
 endif
