@@ -283,10 +283,6 @@ PRODUCT_PRODUCT_PROPERTIES += \
 # 	ro.hardware.keystore=software \
 # 	ro.hardware.gatekeeper=software
 
-# PowerStats HAL
-PRODUCT_SOONG_NAMESPACES += \
-    device/google/tegu/powerstats/tegu
-
 # WiFi Overlay
 PRODUCT_PACKAGES += \
     WifiOverlay2024_M25
