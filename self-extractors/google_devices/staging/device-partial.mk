@@ -11,20 +11,3 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-
-PRODUCT_SOONG_NAMESPACES += \
-    vendor/google_devices/tegu/proprietary \
-
-# AOSP packages required by the blobs
-PRODUCT_PACKAGES := \
-    ShannonIms \
-    ShannonRcs \
-
-PRODUCT_PACKAGES += \
-    libmediaadaptor \
-
-#  blob(s) necessary for tegu hardware
-PRODUCT_COPY_FILES := \
-    vendor/google_devices/tegu/proprietary/com.shannon.imsservice.xml:system_ext/etc/permissions/com.shannon.imsservice.xml:samsung \
-    vendor/google_devices/tegu/proprietary/com.shannon.rcsservice.xml:system_ext/etc/permissions/com.shannon.rcsservice.xml:samsung \
-
