@@ -154,12 +154,6 @@ PRODUCT_SOONG_NAMESPACES += vendor/google_devices/tegu/prebuilts
 # Location
 include device/google/tegu/location/device-gnss.mk
 
-# Display function property settings
-PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
-    vendor.display.lbe.supported=1 \
-    ro.vendor.primarydisplay.google-tg4a.temperature_path=/dev/thermal/tz-by-name/disp_therm/temp \
-    ro.vendor.display.read_temp_interval=30
-
 # Vibrator HAL
 $(call soong_config_set,haptics,kernel_ver,v$(subst .,_,$(TARGET_LINUX_KERNEL_VERSION)))
 ADAPTIVE_HAPTICS_FEATURE := adaptive_haptics_v1
