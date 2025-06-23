@@ -179,10 +179,6 @@ USE_RADIO_HAL_2_2 := true
 # Allow RIL enable/disable ENDC mode during Radio OFF
 ALLOW_SET_ENDC_DURING_RADIO_OFF := true
 
-# Set support for LEA multicodec
-PRODUCT_PRODUCT_PROPERTIES += \
-    bluetooth.core.le_audio.codec_extension_aidl.enabled=true
-
 #Component Override for Pixel Troubleshooting App
 PRODUCT_COPY_FILES += \
     device/google/tegu/tegu-component-overrides.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/tegu-component-overrides.xml
