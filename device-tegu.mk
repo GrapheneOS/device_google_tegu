@@ -166,19 +166,6 @@ else
 $(call inherit-product-if-exists, vendor/goodix/udfps/configuration/udfps_factory.mk)
 endif
 
-# Fingerprint exposure compensation
-PRODUCT_VENDOR_PROPERTIES += \
-    persist.vendor.udfps.als_feed_forward_supported=true \
-    persist.vendor.udfps.auth_filter.mt_filter.enabled=true \
-    persist.vendor.udfps.boost_whole_auth_path_supported=true \
-    persist.vendor.udfps.capture_retrying_acquired_msg_supported=false \
-    persist.vendor.udfps.fps_touch_handler_supported=true \
-    persist.vendor.udfps.fps_touch_handler.handle_down_up_events=true \
-    persist.vendor.udfps.lhbm_controlled_in_hal_supported=true \
-    persist.vendor.udfps.max_touch_filter_supported=true \
-    persist.vendor.udfps.set_lhbm_in_advance=true \
-    persist.vendor.udfps.auto_exposure_compensation_supported=true
-
 # Telephony Satellite Feature
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.satellite.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.telephony.satellite.xml
