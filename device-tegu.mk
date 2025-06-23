@@ -177,10 +177,6 @@ USE_RADIO_HAL_2_2 := true
 # Allow RIL enable/disable ENDC mode during Radio OFF
 ALLOW_SET_ENDC_DURING_RADIO_OFF := true
 
-# Set support for LEA multicodec
-PRODUCT_PRODUCT_PROPERTIES += \
-    bluetooth.core.le_audio.codec_extension_aidl.enabled=true
-
 # sysconfigs from stock OS
 PRODUCT_COPY_FILES += \
     device/google/tegu/product-sysconfig-stock.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/product-sysconfig-stock.xml
