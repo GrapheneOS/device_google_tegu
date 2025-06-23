@@ -154,9 +154,6 @@ PRODUCT_SOONG_NAMESPACES += vendor/google_devices/tegu/prebuilts
 # Location
 include device/google/tegu/location/device-gnss.mk
 
-# Media Performance Class 13
-PRODUCT_PROPERTY_OVERRIDES += ro.odm.build.media_performance_class=33
-
 # Display function property settings
 PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
     vendor.display.lbe.supported=1 \
