@@ -68,8 +68,6 @@ $(call soong_config_set,lyric,tuning_product,tegu)
 $(call soong_config_set,google3a_config,target_device,tegu)
 $(call soong_config_set,lyric,radioext_interface_type,aidl)
 
-PRODUCT_DEFAULT_PROPERTY_OVERRIDES += ro.surface_flinger.ignore_hdr_camera_layers=true
-
 # Init files
 PRODUCT_COPY_FILES += \
 	device/google/tegu/conf/init.tegu.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.tegu.rc
