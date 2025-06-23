@@ -154,9 +154,6 @@ PRODUCT_SOONG_NAMESPACES += vendor/google_devices/tegu/prebuilts
 # Location
 include device/google/tegu/location/device-gnss.mk
 
-PRODUCT_VENDOR_PROPERTIES += \
-	persist.device_config.configuration.disable_rescue_party=true
-
 # OIS with system imu
 PRODUCT_VENDOR_PROPERTIES += \
     persist.vendor.camera.ois_with_system_imu=true
