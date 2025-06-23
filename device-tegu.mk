@@ -153,8 +153,6 @@ PRODUCT_SOONG_NAMESPACES += vendor/google_devices/tegu/prebuilts
 
 # Location
 include device/google/tegu/location/device-gnss.mk
-# For GPS property
-PRODUCT_VENDOR_PROPERTIES += ro.vendor.gps.pps.enabled=true
 
 PRODUCT_VENDOR_PROPERTIES += \
 	persist.device_config.configuration.disable_rescue_party=true
