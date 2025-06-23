@@ -152,10 +152,6 @@ PRODUCT_SOONG_NAMESPACES += vendor/google_devices/tegu/prebuilts
 # Location
 include device/google/tegu/location/device-gnss.mk
 
-# OIS with system imu
-PRODUCT_VENDOR_PROPERTIES += \
-    persist.vendor.camera.ois_with_system_imu=true
-
 # Allow external binning setting
 PRODUCT_VENDOR_PROPERTIES += \
     persist.vendor.camera.allow_external_binning_setting=true
