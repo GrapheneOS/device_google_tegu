@@ -129,15 +129,6 @@ endif
 PRODUCT_PACKAGES += \
     libspeechenhancer
 
-# Override BQR mask to enable LE Audio Choppy report, remove BTRT logging
-ifneq (,$(filter userdebug eng, $(TARGET_BUILD_VARIANT)))
-PRODUCT_PRODUCT_PROPERTIES += \
-    persist.bluetooth.bqr.event_mask=295006 \
-    persist.bluetooth.bqr.vnd_quality_mask=29 \
-    persist.bluetooth.bqr.vnd_trace_mask=0 \
-    persist.bluetooth.vendor.btsnoop=true
-endif
-
 # WiFi Overlay
 PRODUCT_PACKAGES += \
     WifiOverlay2024_M25
