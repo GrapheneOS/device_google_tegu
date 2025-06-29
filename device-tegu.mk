@@ -50,8 +50,6 @@ $(call inherit-product-if-exists, vendor/google_devices/tegu/proprietary/device-
 $(call inherit-product-if-exists, vendor/google_devices/tegu/proprietary/tegu/device-vendor-tegu.mk)
 
 # display
-DEVICE_PACKAGE_OVERLAYS += device/google/tegu/tegu/overlay
-
 ifeq ($(RELEASE_PIXEL_AIDL_AUDIO_HAL),true)
 USE_AUDIO_HAL_AIDL := true
 endif
@@ -94,8 +92,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
 	$(RELEASE_PACKAGE_NFC_STACK) \
 	Tag \
-	android.hardware.nfc-service.st \
-	NfcOverlayTegu
+	android.hardware.nfc-service.st
 
 # SecureElement
 PRODUCT_PACKAGES += \
@@ -130,14 +127,6 @@ endif
 
 PRODUCT_PACKAGES += \
     libspeechenhancer
-
-# WiFi Overlay
-PRODUCT_PACKAGES += \
-    WifiOverlay2024_M25
-
-# Settings Overlay
-PRODUCT_PACKAGES += \
-    SettingsTeguOverlay
 
 # Trusty liboemcrypto.so
 PRODUCT_SOONG_NAMESPACES += vendor/google_devices/tegu/prebuilts
