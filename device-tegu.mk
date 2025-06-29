@@ -92,8 +92,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
 	$(RELEASE_PACKAGE_NFC_STACK) \
 	Tag \
-	android.hardware.nfc-service.st \
-	NfcOverlayTegu
+	android.hardware.nfc-service.st
 
 # SecureElement
 PRODUCT_PACKAGES += \
@@ -128,14 +127,6 @@ endif
 
 PRODUCT_PACKAGES += \
     libspeechenhancer
-
-# WiFi Overlay
-PRODUCT_PACKAGES += \
-    WifiOverlay2024_M25
-
-# Settings Overlay
-PRODUCT_PACKAGES += \
-    SettingsTeguOverlay
 
 # Trusty liboemcrypto.so
 PRODUCT_SOONG_NAMESPACES += vendor/google_devices/tegu/prebuilts
